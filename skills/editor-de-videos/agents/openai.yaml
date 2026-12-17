@@ -1,0 +1,14 @@
+interface:
+  display_name: Editor de videos
+  short_description: Montaje de clips, audio y subtítulos animados
+  default_prompt: Usa $editor-de-videos para montar mis clips según el tema indicado
+    y guardar el MP4 en mi Drive.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<title>Editor de videos</title>
+<rect width="128" height="128" rx="30" fill="#221E1B"/>
+<path d="M20 51h88v42q0 12-12 12H32q-12 0-12-12Z" fill="#FF704D"/>
+<path d="M55 65q0-4 4-2l22 13q4 2 0 4L59 93q-4 2-4-2Z" fill="#FFF6DD"/>
+<g transform="rotate(-10 20 45)"><rect x="20" y="27" width="88" height="18" rx="5" fill="#FFF6DD"/><path d="M34 27l10 18h10L44 27zm25 0 10 18h10L69 27zm25 0 10 18h10L94 27z" fill="#FF704D"/></g>
+</svg>
